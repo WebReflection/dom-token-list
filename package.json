@@ -1,0 +1,30 @@
+{
+  "name": "@webreflection/dom-token-list",
+  "version": "0.0.0",
+  "description": "A minimal DOMTokenList Array based implementation",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "files": [
+    "index.js",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dom",
+    "token",
+    "list",
+    "DOMTokenList"
+  ],
+  "author": "Andrea Giammarchi",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WebReflection/dom-token-list.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WebReflection/dom-token-list/issues"
+  },
+  "homepage": "https://github.com/WebReflection/dom-token-list#readme"
+}
